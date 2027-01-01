@@ -11,7 +11,7 @@
     "jsr:@std/internal@^1.0.14": "1.0.14",
     "jsr:@std/path@1": "1.1.6",
     "jsr:@std/path@^1.1.5": "1.1.6",
-    "npm:iconv-lite@~0.7.3": "0.7.3"
+    "npm:iconv-lite@~0.7.4": "0.7.4"
   },
   "jsr": {
     "@b-fuze/deno-dom@0.1.56": {
@@ -56,8 +56,8 @@
     }
   },
   "npm": {
-    "iconv-lite@0.7.3": {
-      "integrity": "sha512-IKXpvIzjnC9XTAUbVBcMfGS0EPaIXtW6v+zr+RRp+hqULEpo0owZax6wyRwPOJbWbzjYspQwusTsfVr0ifh4uQ==",
+    "iconv-lite@0.7.4": {
+      "integrity": "sha512-JIWRI772uq3lLY2dGXobofJrNapseScFiTWtnDpC4PP+QnoFjP6AFx0xgTofV5NWnK8U3ZxapTj7HV6jOumurA==",
       "dependencies": [
         "safer-buffer"
       ]
@@ -71,7 +71,7 @@
       "jsr:@b-fuze/deno-dom@~0.1.56",
       "jsr:@std/crypto@1.1.0",
       "jsr:@std/encoding@^1.0.11",
-      "npm:iconv-lite@~0.7.3"
+      "npm:iconv-lite@~0.7.4"
     ]
   }
 }
